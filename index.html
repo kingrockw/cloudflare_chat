@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>七夕节快乐 - 牛郎织女相会</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="stars"></div>
+        <div class="night-sky">
+            <div class="moon"></div>
+            <div class="cloud cloud1"></div>
+            <div class="cloud cloud2"></div>
+            <div class="cloud cloud3"></div>
+        </div>
+
+        <header class="title-section">
+            <h1 class="main-title">七夕节快乐</h1>
+            <p class="subtitle">愿天下有情人终成眷属</p>
+        </header>
+
+        <main class="game-section">
+            <div class="story-text">
+                <p>传说中，牛郎织女被银河分隔两岸，只有在七夕这一天才能相会。</p>
+                <p>快来帮助他们搭建鹊桥，让有情人终成眷属吧！</p>
+            </div>
+
+            <div class="game-area">
+                <div class="river">
+                    <div class="character niulang" id="niulang">
+                        <div class="character-body"></div>
+                        <div class="character-name">牛郎</div>
+                    </div>
+                    <div class="magpie-bridge" id="bridge"></div>
+                    <div class="character zhinv" id="zhinv">
+                        <div class="character-body"></div>
+                        <div class="character-name">织女</div>
+                    </div>
+                </div>
+                
+                <div class="game-controls">
+                    <button class="game-btn" id="buildBridge">搭建鹊桥</button>
+                    <button class="game-btn" id="resetGame">重新开始</button>
+                    <div class="score">
+                        <span id="attempts">尝试次数: 0</span>
+                        <span id="success">成功次数: 0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="love-messages" id="messages">
+                <div class="message-item">点击"搭建鹊桥"开始游戏</div>
+            </div>
+
+            <div class="interactive-hearts" id="heartsContainer"></div>
+        </main>
+
+        <footer class="wishes">
+            <div class="wish-card">
+                <h3>💕 七夕祝福 💕</h3>
+                <div class="blessing-text" id="blessing">
+                    银河之上，星光璀璨，愿所有相爱的人都能跨越时空的阻隔，永远幸福美满！
+                </div>
+                <button class="wish-btn" id="newWish">获取新祝福</button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
